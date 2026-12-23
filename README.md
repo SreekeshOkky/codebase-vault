@@ -1,4 +1,4 @@
-# knowledge-graph
+# codebase-vault
 
 A Claude Code plugin that maps your codebase as an [Obsidian](https://obsidian.md) vault, and keeps the map matched to the code.
 
@@ -10,19 +10,21 @@ See a finished one: the [software factory's vault](https://github.com/SreekeshOk
 You need Claude Code, git and Node 20 or newer. You need Obsidian only to browse the graph.
 
 ```bash
-claude plugin marketplace add SreekeshOkky/knowledge-graph
+claude plugin marketplace add SreekeshOkky/codebase-vault
 ```
 ```bash
-claude plugin install knowledge-graph@knowledge-graph
+claude plugin install codebase-vault@codebase-vault
 ```
 
 Then open Claude Code in your repo and run:
 
 ```
-/knowledge-graph:knowledge-graph
+/codebase-vault:codebase-vault
 ```
 
 A repo with about 20 source and test files took 8 minutes. For more than about 150 files, see [Large repos](#large-repos).
+
+This plugin was called `knowledge-graph` until version 0.2.0. If you installed it under that name, uninstall it and install it again with the commands above. Your vault doesn't change: it stays in `knowledge-graph/`.
 
 ## What it adds to your repo
 - **`knowledge-graph/`:** the vault, with one Markdown note per source and test file, or per folder in a large repo, plus notes for concepts and decisions.
@@ -86,8 +88,8 @@ The hooks never edit your notes or code, or run commands from your repo. Claude 
 - The hooks see only changes made during a Claude Code turn. The CI check covers the rest.
 
 ## Other ways to run it
-- **From a local copy:** `claude --plugin-dir /path/to/knowledge-graph`
-- **The skill without the hooks:** copy `skills/knowledge-graph/` into `~/.claude/skills/`, then run `/knowledge-graph`.
+- **From a local copy:** `claude --plugin-dir /path/to/codebase-vault`
+- **The skill without the hooks:** copy `skills/codebase-vault/` into `~/.claude/skills/`, then run `/codebase-vault`.
 - **With Bases and Canvas files:** add Obsidian's own [obsidian-skills](https://github.com/obsidianmd/obsidian-skills). It's optional.
 
 ## Background

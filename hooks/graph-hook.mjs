@@ -47,13 +47,13 @@ function main(mode, input) {
     if (missing.length) context.push(`The vault is out of date: its notes list files that no longer exist (${missing.slice(0, 10).join(", ")}${missing.length > 10 ? `, and ${missing.length - 10} more` : ""}).`);
     if (map && existsSync(join(root, MARKER))) {
       const { units, missing } = progress(root, map, notes);
-      if (missing.length) context.push(`The vault is unfinished: ${missing.length} of ${units.length} mapped files and folders have no note yet. Don't resume the build unless the user asks; the knowledge-graph skill picks up where it stopped.`);
+      if (missing.length) context.push(`The vault is unfinished: ${missing.length} of ${units.length} mapped files and folders have no note yet. Don't resume the build unless the user asks; the codebase-vault skill picks up where it stopped.`);
     }
     console.log(JSON.stringify({ hookSpecificOutput: { hookEventName: "SessionStart", additionalContext: context.join("\n") } }));
     return;
   }
 
-  const state = join(process.env.CLAUDE_PLUGIN_DATA ?? tmpdir(), "knowledge-graph-hook", String(input.session_id).replace(/[^\w-]/g, ""));
+  const state = join(process.env.CLAUDE_PLUGIN_DATA ?? tmpdir(), "codebase-vault-hook", String(input.session_id).replace(/[^\w-]/g, ""));
   const baseFile = join(state, "base.json");
   // Clearing the snapshot only when a turn ends keeps the first one if the user
   // interrupts, or sends another message, before Claude has finished.

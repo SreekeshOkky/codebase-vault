@@ -1,10 +1,10 @@
 ---
-name: knowledge-graph
+name: codebase-vault
 description: Document a codebase as an Obsidian vault with a note per file or per folder, dependency links generated from the imports, and a CI check that fails when the vault and the code disagree. Use when asked to map a codebase in Obsidian, build a knowledge graph or architecture map of a repo, keep such a vault in sync with code changes, or resume an unfinished one.
 argument-hint: "[path-to-repo]"
 ---
 
-# knowledge-graph
+# codebase-vault
 
 Build a vault that explains the repo, and a script that keeps it matched to the code.
 
