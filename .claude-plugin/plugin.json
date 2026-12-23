@@ -1,0 +1,19 @@
+{
+  "name": "knowledge-graph",
+  "displayName": "Knowledge Graph",
+  "version": "0.1.0",
+  "description": "Provides /knowledge-graph, which documents a repo as an Obsidian vault whose dependency links are generated from the code and checked in CI, and hooks that have Claude consult the notes and update them when it changes code.",
+  "author": {
+    "name": "Sreekesh OS",
+    "url": "https://github.com/SreekeshOkky"
+  },
+  "homepage": "https://github.com/SreekeshOkky/knowledge-graph#readme",
+  "repository": "https://github.com/SreekeshOkky/knowledge-graph",
+  "license": "MIT",
+  "keywords": [
+    "obsidian",
+    "knowledge-graph",
+    "documentation",
+    "architecture"
+  ]
+}

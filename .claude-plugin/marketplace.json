@@ -1,0 +1,12 @@
+{
+  "name": "knowledge-graph",
+  "description": "A map of your codebase in Obsidian, with links generated from the code.",
+  "owner": { "name": "Sreekesh OS", "url": "https://github.com/SreekeshOkky" },
+  "plugins": [
+    {
+      "name": "knowledge-graph",
+      "source": "./",
+      "description": "Documents a repo as an Obsidian vault and has Claude keep the notes current."
+    }
+  ]
+}

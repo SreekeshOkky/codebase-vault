@@ -1,0 +1,14 @@
+{
+  "description": "Points Claude to the knowledge-graph vault at the start of a session. At the end of a turn that changed code, asks Claude to update the knowledge-graph notes that describe it.",
+  "hooks": {
+    "SessionStart": [
+      { "matcher": "startup|clear|compact", "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/graph-hook.mjs\" session", "timeout": 20 }] }
+    ],
+    "UserPromptSubmit": [
+      { "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/graph-hook.mjs\" start", "timeout": 20 }] }
+    ],
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/graph-hook.mjs\" stop", "timeout": 20 }] }
+    ]
+  }
+}
